@@ -1,13 +1,27 @@
-# Bashed — Lab Learning Summary
+# Bashed — Security Assessment Summary
 
-## Scope
-Authorized Hack The Box lab. Retired status reported by the author, not independently verified.
+## Scope and context
+Authorized Hack The Box training environment. Retired status is author-reported. The purpose of this document is to communicate security learning and defensive considerations, not to reproduce the lab solution.
 
-## Documented learning domain
-Privilege management.
+## Security domain
+Linux privilege management.
 
-## Defensive review objective
-Review relevant security controls, configuration baselines, access restrictions and monitoring for this domain. This is a general recommendation, not a verified finding.
+## Documented observations
+The private session notes cover the following topics: PHP, sudo and a documented lessons-learned section.
 
-## Documentation status
-Private lab notes exist. Detailed evidence and conclusions require further editorial review. This public summary does not establish successful completion or independent validation. No operational instructions, credentials or flags are included.
+These topics describe the material reviewed; their presence does not independently establish a vulnerability or successful exploitation.
+
+## Assessment methodology
+The editorial review organizes the recorded material into technology identification, security-control review and interpretation of evidence. A production assessment would additionally require explicit scope, reproducible evidence, validation and agreed severity criteria.
+
+## Potential impact
+Weak controls in the identified domain may affect confidentiality, integrity or administrative trust boundaries. Impact and severity depend on actual exposure, configuration and business context; no production severity rating is assigned.
+
+## Recommended remediation and validation
+Review service account permissions and privileged scheduled workloads. Validate the relevant controls against an approved baseline and record the results of authorized retesting. These recommendations are editorial additions, not claims that remediation was implemented in the lab.
+
+## Learning objectives
+Develop the ability to distinguish observations from assumptions, explain the security significance of the documented technologies and translate technical evidence into actionable control improvements.
+
+## Evidence and limitations
+Based on the author's private Notion notes. Raw logs, credentials, flags and operational exploitation instructions are omitted. Completion, independent validation and remediation effectiveness are not asserted by this summary.

@@ -1,22 +1,27 @@
 # Usage — Security Assessment Summary
 
-## Scope
-Authorized Hack The Box training lab. Retired status reported by the author; not independently verified.
+## Scope and context
+Authorized Hack The Box training environment. Retired status is author-reported. The purpose of this document is to communicate security learning and defensive considerations, not to reproduce the lab solution.
 
 ## Security domain
-Web application security
+Web security.
 
-## Findings overview
-The private notes document SQL injection and authentication-related security assessment, followed by a review of privilege boundaries.
+## Documented observations
+The private session notes cover the following topics: SQL injection, authentication and privilege management; post-mortem covers errors, rabbit holes and assistance.
+
+These topics describe the material reviewed; their presence does not independently establish a vulnerability or successful exploitation.
+
+## Assessment methodology
+The editorial review organizes the recorded material into technology identification, security-control review and interpretation of evidence. A production assessment would additionally require explicit scope, reproducible evidence, validation and agreed severity criteria.
 
 ## Potential impact
-The identified control weaknesses may undermine confidentiality or privilege boundaries in comparable environments. Production impact depends on deployment context.
+Weak controls in the identified domain may affect confidentiality, integrity or administrative trust boundaries. Impact and severity depend on actual exposure, configuration and business context; no production severity rating is assigned.
 
-## Recommended remediation
-Review database query parameterization, authentication controls and least-privilege configuration.
+## Recommended remediation and validation
+Use parameterized queries, review authentication and enforce least privilege. Validate the relevant controls against an approved baseline and record the results of authorized retesting. These recommendations are editorial additions, not claims that remediation was implemented in the lab.
 
-## Lessons learned
-The post-mortem records investigation errors, rabbit holes, assistance received and consolidated knowledge. Preserve the distinction between independent and assisted work.
+## Learning objectives
+Develop the ability to distinguish observations from assumptions, explain the security significance of the documented technologies and translate technical evidence into actionable control improvements.
 
 ## Evidence and limitations
-Based on the author's private lab notes. Operational commands, credentials, flags and exploit reproduction details are omitted. This is a learning summary, not an independently validated penetration test report.
+Based on the author's private Notion notes. Raw logs, credentials, flags and operational exploitation instructions are omitted. Completion, independent validation and remediation effectiveness are not asserted by this summary.
