@@ -1,51 +1,51 @@
 # Hack The Box — Lab inventory
 
-43 lab note pages indexed from the author's private learning archive. Inclusion does not establish completion or independent validation. Detailed reports are pending editorial review and platform publication eligibility checks.
+43 lab note pages: 42 public learning summaries and one active lab withheld. Retired status is author-reported. Inclusion does not establish completion or independent validation.
 
-| Lab | Documentation status |
+| Lab | Documentation |
 | --- | --- |
-| Orion | Private notes; review pending |
-| Nexus | Private notes; review pending |
-| Support | Private notes; review pending |
-| Enigma | Private notes; review pending |
-| Shocker | Private notes; review pending |
-| Lame | Private notes; review pending |
-| Bashed | Private notes; review pending |
-| Nibbles | Private notes; review pending |
-| Openadmin | Private notes; review pending |
-| Usage | Private notes; review pending |
-| Blue | Private notes; review pending |
-| Legacy | Private notes; review pending |
-| Sightless | Private notes; review pending |
-| Netmon | Private notes; review pending |
-| Knife | Private notes; review pending |
-| Keeper | Private notes; review pending |
-| Wifinetic | Private notes; review pending |
-| Return | Private notes; review pending |
-| Broker | Private notes; review pending |
-| Sau | Private notes; review pending |
-| Optimum | Private notes; review pending |
-| Retro | Private notes; review pending |
-| Blocky | Private notes; review pending |
-| Expressway | Private notes; review pending |
-| Headless | Private notes; review pending |
-| Reactor | Private notes; review pending |
-| Granny | Private notes; review pending |
-| Antique | Private notes; review pending |
-| Cozyhosting | Private notes; review pending |
-| Analytics | Private notes; review pending |
-| CodePartTwo | Private notes; review pending |
-| Devvortex | Private notes; review pending |
-| Underpass | Private notes; review pending |
-| Boardlight | Private notes; review pending |
-| Cicada | Private notes; review pending |
-| Busqueda | Private notes; review pending |
-| Data | Private notes; review pending |
-| Grandpa | Private notes; review pending |
-| Baby | Private notes; review pending |
-| Facts | Private notes; review pending |
-| Manage | Private notes; review pending |
-| PermX | Private notes; review pending |
-| Connected | Private notes; review pending |
+| [Orion](orion.md) | Public learning summary |
+| [Nexus](nexus.md) | Public learning summary |
+| [Support](support.md) | Public learning summary |
+| [Enigma](enigma.md) | Public learning summary |
+| [Shocker](shocker.md) | Public learning summary |
+| [Lame](lame.md) | Public learning summary |
+| [Bashed](bashed.md) | Public learning summary |
+| [Nibbles](nibbles.md) | Public learning summary |
+| [Openadmin](openadmin.md) | Public learning summary |
+| [Usage](usage.md) | Public learning summary |
+| [Blue](blue.md) | Public learning summary |
+| [Legacy](legacy.md) | Public learning summary |
+| [Sightless](sightless.md) | Public learning summary |
+| [Netmon](netmon.md) | Public learning summary |
+| [Knife](knife.md) | Public learning summary |
+| [Keeper](keeper.md) | Public learning summary |
+| [Wifinetic](wifinetic.md) | Public learning summary |
+| [Return](return.md) | Public learning summary |
+| [Broker](broker.md) | Public learning summary |
+| [Sau](sau.md) | Public learning summary |
+| [Optimum](optimum.md) | Public learning summary |
+| [Retro](retro.md) | Public learning summary |
+| [Blocky](blocky.md) | Public learning summary |
+| [Expressway](expressway.md) | Public learning summary |
+| [Headless](headless.md) | Public learning summary |
+| [Reactor](reactor.md) | Public learning summary |
+| [Granny](granny.md) | Public learning summary |
+| [Antique](antique.md) | Public learning summary |
+| [Cozyhosting](cozyhosting.md) | Public learning summary |
+| [Analytics](analytics.md) | Public learning summary |
+| [CodePartTwo](codeparttwo.md) | Public learning summary |
+| [Devvortex](devvortex.md) | Public learning summary |
+| [Underpass](underpass.md) | Public learning summary |
+| [Boardlight](boardlight.md) | Public learning summary |
+| [Cicada](cicada.md) | Public learning summary |
+| [Busqueda](busqueda.md) | Public learning summary |
+| [Data](data.md) | Public learning summary |
+| [Grandpa](grandpa.md) | Public learning summary |
+| [Baby](baby.md) | Public learning summary |
+| [Facts](facts.md) | Public learning summary |
+| [Manage](manage.md) | Public learning summary |
+| [PermX](permx.md) | Public learning summary |
+| Connected | Active — withheld |
 
-No flags, credentials or operational walkthroughs are included in this index.
+Detailed private notes are retained separately. No flags, credentials or operational walkthroughs are included.
